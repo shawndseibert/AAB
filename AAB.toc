@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Auto Action Bar (AAB)
+## Notes: Preview, apply and undo a spellbook-based action bar. Type /aab.
+## Author: Shawn
+## Version: 0.4.8
+## SavedVariablesPerCharacter: AABCharacterDB
+## IconTexture: 133741
+## AddonCompartmentFunc: AAB_OnAddonCompartmentClick
+## AllowLoadGameType: camelot, forever
+
+Profiles.lua
+Build.lua
+Actions.lua
+Layouts.lua
+Priority.lua
+Bindings.lua
+UI.lua
